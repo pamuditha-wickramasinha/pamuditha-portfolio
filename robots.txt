@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pamuditha-wickramasinha.github.io/pamuditha-portfolio/sitemap.xml
